@@ -12,10 +12,11 @@
     <AssemblyName>Signet.License</AssemblyName>
     <RootNamespace>Signet</RootNamespace>
     <PackageId>Signet.License</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <Description>Licensing for .NET apps: activate, check offline, re-check, free a seat, find updates.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
     <Authors>Signet</Authors>
     <PackageProjectUrl>https://signetzero.com/docs/sdks/csharp-sdk/</PackageProjectUrl>
     <RepositoryUrl>https://github.com/signetzero/signet-dotnet</RepositoryUrl>
@@ -28,6 +29,7 @@
   <ItemGroup>
     <InternalsVisibleTo Include="Signet.License.Tests" />
     <None Include="README.md" Pack="true" PackagePath="/" />
+    <None Include="icon.png" Pack="true" PackagePath="/" />
   </ItemGroup>
 
 </Project>

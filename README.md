@@ -16,8 +16,13 @@ is cheap enough to call every frame).
 
 ## Install
 
-Copy `SignetLicense.cs` into your project, or clone [this repository](https://github.com/signetzero/signet-dotnet) and
-reference `Signet.License.csproj`. It compiles as C# 9, including in Unity.
+Install it from [NuGet](https://www.nuget.org/packages/Signet.License):
+
+```
+dotnet add package Signet.License
+```
+
+In Unity, or without NuGet, copy `SignetLicense.cs` into your project: it compiles as C# 9.
 
 ## Quick start (a desktop app or CLI)
 
