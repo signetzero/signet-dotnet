@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- netstandard2.0: .NET Framework 4.6.1+, Unity, Mono. net8.0 adds mode 600 license files on Linux and macOS. -->
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <!-- C# 9, so SignetLicense.cs also compiles when copied into a Unity project. -->
+    <LangVersion>9.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <AssemblyName>Signet.License</AssemblyName>
+    <RootNamespace>Signet</RootNamespace>
+    <PackageId>Signet.License</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Licensing for .NET apps: activate, check offline, re-check, free a seat, find updates.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
+    <DisableTransitiveFrameworkReferenceDownloads>true</DisableTransitiveFrameworkReferenceDownloads>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="Signet.License.Tests" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>
