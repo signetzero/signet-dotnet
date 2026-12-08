@@ -12,12 +12,14 @@
     <AssemblyName>Signet.License</AssemblyName>
     <RootNamespace>Signet</RootNamespace>
     <PackageId>Signet.License</PackageId>
-    <Version>1.0.1</Version>
-    <Description>Licensing for .NET apps: activate, check offline, re-check, free a seat, find updates.</Description>
+    <Version>1.0.2</Version>
+    <Description>Signet licensing for .NET apps: activate, check offline, re-check, free a seat, find updates.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
     <Authors>Signet</Authors>
+    <Copyright>Signet</Copyright>
+    <PackageReleaseNotes>https://signetzero.com/changelog/</PackageReleaseNotes>
     <PackageProjectUrl>https://signetzero.com/docs/sdks/csharp-sdk/</PackageProjectUrl>
     <RepositoryUrl>https://github.com/signetzero/signet-dotnet</RepositoryUrl>
     <RepositoryType>git</RepositoryType>

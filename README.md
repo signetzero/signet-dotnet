@@ -1,6 +1,6 @@
 # Signet .NET SDK
 
-Licensing for .NET apps: Windows desktop (WPF, WinForms, WinUI), Unity, console and CLI
+[Signet](https://signetzero.com/) licensing for .NET apps: Windows desktop (WPF, WinForms, WinUI), Unity, console and CLI
 tools, and ASP.NET servers. Activate a key, check it offline whenever you like, re-check
 it in the background, free the seat, and find updates. One file, no dependencies.
 

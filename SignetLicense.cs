@@ -741,7 +741,7 @@ namespace Signet
     /// one site or machine. Safe to use from several threads.</summary>
     public sealed class LicenseClient
     {
-        public const string Version = "1.0.1";
+        public const string Version = "1.0.2";
         const double Day = 86400, Retry = 6 * 3600; // a failed re-check is retried after 6 hours
 
         // The only two 404 answers that mean "not licensed here" (spec, Re-checking).
