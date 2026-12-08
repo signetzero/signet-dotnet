@@ -195,3 +195,8 @@ keys, refuse altered and malleable signatures, check the JSON reader against
 SDK's net8.0 build) and on .NET Framework 4.8 (its netstandard2.0 build), and end to end
 against a running server: the sandbox test keys, then a live license through update,
 download and revocation.
+
+## Other languages
+
+Signet has SDKs for ten languages, all built on the same client spec: see
+[Signet SDKs](https://signetzero.com/docs/sdks/).
