@@ -16,6 +16,11 @@
     <Description>Licensing for .NET apps: activate, check offline, re-check, free a seat, find updates.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
+    <Authors>Signet</Authors>
+    <PackageProjectUrl>https://signetzero.com/docs/sdks/csharp-sdk/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/signetzero/signet-dotnet</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>license;licensing;license-key;software-licensing;ed25519</PackageTags>
     <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
     <DisableTransitiveFrameworkReferenceDownloads>true</DisableTransitiveFrameworkReferenceDownloads>
   </PropertyGroup>
